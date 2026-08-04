@@ -7,7 +7,7 @@ members = [
     "trust-tasks-proof",
     "trust-tasks-didcomm",
     "trust-tasks-tsp",
-    "trust-tasks-capability-client",
+    "trust-tasks-gen"
 ]
 
 [workspace.package]

@@ -1,0 +1,23 @@
+[package]
+name = "trust-tasks-gen"
+version = "0.1.0"
+edition.workspace = true
+rust-version = "1.95"
+license.workspace = true
+repository.workspace = true
+description = "CLI tool that generates representative DIDComm v2.1 envelopes for every Trust Task message type and exports them as JSON."
+keywords = ["trust-tasks", "didcomm", "cli", "generator"]
+categories = ["command-line-utilities"]
+publish = false
+
+[[bin]]
+name = "trust-tasks-gen"
+path = "src/main.rs"
+
+[dependencies]
+trust-tasks-rs = { path = "../trust-tasks-rs", version = "0.2" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+uuid = { version = "1", features = ["v4"] }
+clap = { version = "4", features = ["derive"] }
